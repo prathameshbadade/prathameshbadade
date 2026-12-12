@@ -1,6 +1,6 @@
 # Hi, I'm Prathamesh Badade 👋
 
-### Aspiring Java Full Stack Developer
+### Java Full Stack Developer
 
 I am an aspiring software developer from Pune, Maharashtra, India.
 
