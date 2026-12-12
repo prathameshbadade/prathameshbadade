@@ -11,7 +11,6 @@ I enjoy learning programming, solving problems, and building software applicatio
 - 🎓 Engineering Graduate
 - 💻 Interested in Java Full Stack Development
 - 🌱 Learning Spring Boot and React
-- 🌱 Learning Python and Hibernate
 - 🧠 Practicing Data Structures and Algorithms
 - 🎯 Looking for Entry-Level Software Developer Opportunities
 
