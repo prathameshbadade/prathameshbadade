@@ -1,16 +1,58 @@
-## Hi there 👋
+# Hi, I'm Prathamesh Badade 👋
 
-<!--
-**prathameshbadade/prathameshbadade** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Java Full Stack Developer
 
-Here are some ideas to get you started:
+I am an aspiring software developer from Pune, Maharashtra, India.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning programming, solving problems, and building software applications.
+
+## 👨‍💻 About Me
+
+- 🎓 Engineering Graduate
+- 💻 Interested in Java Full Stack Development
+- 🌱 Learning Spring Boot and React
+- 🧠 Practicing Data Structures and Algorithms
+- 🎯 Looking for Entry-Level Software Developer Opportunities
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- Java
+- C
+- C++
+- Python
+
+**Backend Development**
+- Spring Boot
+- REST APIs
+- Hibernate
+- JDBC
+
+**Frontend Development**
+- HTML
+- CSS
+- JavaScript
+
+**Databases**
+- MySQL
+- MongoDB
+- Oracle SQL
+
+**Tools**
+- Git
+- GitHub
+- IntelliJ IDEA
+- VS Code
+
+## 🎯 Current Goals
+
+- Improve problem-solving skills
+- Strengthen Java fundamentals
+- Learn Full Stack Development
+- Build real-world projects
+
+## 📫 Connect With Me
+
+- LinkedIn: https://linkedin.com/in/p-badade 
+- GitHub: https://github.com/prathameshbadade
+- Location: Pune, Maharashtra, India
